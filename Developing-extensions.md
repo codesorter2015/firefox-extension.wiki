@@ -9,3 +9,5 @@
 Would like to develop WebExtensions APIs directly for Firefox 
 here is a list of [approved APIs](https://mzl.la/2dVs5Ys) that you can start contributing to.
 
+### Request a new WebExtensions API
+If you want to request a new WebExtensions API, please read [this page](https://wiki.mozilla.org/WebExtensions/NewAPIs). 
